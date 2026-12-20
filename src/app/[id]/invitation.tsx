@@ -40,7 +40,7 @@ export function Invitation({ children }: { children: React.ReactNode }) {
           <div className="cover">
             <Image
               className="cover-art"
-              src="/art/cover.jpg"
+              src="/art/card-cover.jpg"
               alt={COVER_ALT}
               width={1064}
               height={1600}

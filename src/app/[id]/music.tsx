@@ -26,7 +26,7 @@ export const Music = forwardRef<MusicHandle>(function Music(_, ref) {
     const began = performance.now();
     const step = (now: number) => {
       const t = Math.min(1, (now - began) / FADE_MS);
-      audio.volume = from + (target - from) * t;
+      audio.volume = Math.min(1, Math.max(0, from + (target - from) * t));
       if (t < 1) fadeRef.current = requestAnimationFrame(step);
       else then?.();
     };
