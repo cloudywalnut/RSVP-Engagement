@@ -59,11 +59,11 @@ export function Bow({ className = "" }: { className?: string }) {
       </g>
 
       <g className="bow-tail bow-tail-left">
-        <path d="M113 87L81 172L95 163L103 179L127 92Z" fill="url(#bow-tail)" stroke="#83acd9" strokeWidth="1.4" strokeLinejoin="round" />
+        <path d="M113 87L81 172L95 163L103 179L127 92Z" fill="url(#bow-tail)" stroke="#3f6fa8" strokeWidth="2.4" strokeLinejoin="round" />
         <path d="M114 95L92 156" stroke="#fff" strokeWidth="2" strokeLinecap="round" opacity="0.7" />
       </g>
       <g className="bow-tail bow-tail-right">
-        <path d="M126 87L163 176L149 170L146 187L114 93Z" fill="url(#bow-tail)" stroke="#83acd9" strokeWidth="1.4" strokeLinejoin="round" />
+        <path d="M126 87L163 176L149 170L146 187L114 93Z" fill="url(#bow-tail)" stroke="#3f6fa8" strokeWidth="2.4" strokeLinejoin="round" />
         <path d="M127 97L151 160" stroke="#fff" strokeWidth="2" strokeLinecap="round" opacity="0.7" />
       </g>
 
@@ -73,7 +73,7 @@ export function Bow({ className = "" }: { className?: string }) {
       </g>
 
       <g className="bow-knot">
-        <rect x="108" y="66" width="24" height="29" rx="8" fill="url(#bow-satin)" stroke="#83acd9" strokeWidth="1.5" />
+        <rect x="108" y="66" width="24" height="29" rx="8" fill="url(#bow-satin)" stroke="#3f6fa8" strokeWidth="2.6" />
         <path d="M113 73Q120 69 127 73" fill="none" stroke="#fff" strokeWidth="2.2" strokeLinecap="round" opacity="0.85" />
       </g>
 

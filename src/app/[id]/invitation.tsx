@@ -48,7 +48,9 @@ export function Invitation({ children }: { children: React.ReactNode }) {
               priority
             />
             <div className="ribbon" aria-hidden="true">
-              <span className="ribbon-half ribbon-left" />
+              <span className="ribbon-half ribbon-left">
+                <span className="ribbon-text">Tap the bow to open &rarr;</span>
+              </span>
               <span className="ribbon-half ribbon-right" />
             </div>
             <button
@@ -64,7 +66,7 @@ export function Invitation({ children }: { children: React.ReactNode }) {
         )}
       </div>
       <p className="untie-hint" data-state={state} aria-hidden="true" onClick={untie}>
-        Untie the bow to open
+        Tap the bow to open
       </p>
       <Music ref={musicRef} />
     </>
